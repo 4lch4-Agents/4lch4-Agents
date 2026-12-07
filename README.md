@@ -1,4 +1,4 @@
-/home/alcha/agents/4lch4-Agents/README.md<h1 align="center">4lch4-Agents</h1>
+<h1 align="center">4lch4-Agents</h1>
 
 <p align="center">
   The AI agents that work for <a href="https://github.com/4lch4">@4lch4</a>.<br />
